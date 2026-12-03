@@ -4,10 +4,9 @@ A single-contract dApp for the **Binance Wallet / BNB Chain Agent ID Hackathon**
 (submissions 18 Nov – 9 Dec 2026, 60,000 USDC pool). Prediction markets, token swaps,
 a play-to-earn coin-flip game and staking — all gated by holding a Binance Agent ID (`.ai`).
 
-- **Live dApp (BSC Testnet):** hosted artifact — link added after deployment
+- **Live dApp (BSC Testnet):** hosted artifact, slug `agentplay` — wired to the deployed contract below
 - **Contract:** `contracts/AgentPlay.sol` — one consolidated contract (token + hub)
-- **Status:** testnet deployment pending a faucet claim for test BNB (see below).
-  No real funds have been spent. Nothing has been submitted to the hackathon.
+- **Status:** DEPLOYED on BSC testnet 2026-12-03 (contract `0x4BBdcE0C7E5FB66687747509f7a745782D75810D`, Sourcify exact match, seeded + liquid). No real funds have been spent. Nothing has been submitted to the hackathon yet.
 
 ## What it does
 
