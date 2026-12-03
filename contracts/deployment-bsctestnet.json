@@ -1,0 +1,24 @@
+{
+  "network": "bsctestnet",
+  "chainId": 97,
+  "contract": "AgentPlay",
+  "address": "0x4BBdcE0C7E5FB66687747509f7a745782D75810D",
+  "deployTx": "0x3dfc61697706b5a1886b76ce2a0191c6ae37d610d7fdd6679e5ee6445908aa39",
+  "deployGasUsed": "2978313",
+  "agentIdContractMainnet": "0x60b9262456de011f7d15a54cdd8c48baaa8b022f",
+  "localRegistry": true,
+  "pancakeSwapRouterTestnet": "0xD99D1c33F9fC3444f8101754aBC46c52416550D1",
+  "pancakeSwapFactoryTestnet": "0x6725F303b657a9451d8BA641348b6761A6CC7a17",
+  "deployer": "0x06de07b42b0d97069A5351d2B70B7D8AFC42a818",
+  "seeded": {
+    "gamePoolTbnb": "0.02",
+    "stakingRewardPoolAplay": "200000",
+    "liquidityAplay": "300000",
+    "liquidityTbnb": "0.03",
+    "markets": [
+      "Will BTC close above $95,000 on 10 Dec 2026? (YES/NO)",
+      "Arsenal vs Real Madrid — who wins? (UCL, 9 Dec 2026) (Home/Draw/Away)"
+    ]
+  },
+  "deployedAtUtc": "2026-12-03T08:21:48.764Z"
+}
